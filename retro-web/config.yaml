@@ -1,5 +1,5 @@
 name: Retro Web
-version: 0.1.0
+version: 0.1.1
 slug: retro-web
 description: Profile-based retro game library with server-side saves
 url: https://github.com/ioncb-hassio-addons/app-retro-web
