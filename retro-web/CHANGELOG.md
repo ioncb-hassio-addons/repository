@@ -1,8 +1,13 @@
 ## What’s changed
 
+## 🧰 Maintenance
+
+- fix: upgrade Node.js and npm to newer versions @jhoncb ([#29](https://github.com/ioncb-hassio-addons/app-retro-web/pull/29))
+
 ## ⬆️ Dependency updates
 
-- ⬆️ Update alpine_3_24/libcrypto3 to v3.5.10-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#20](https://github.com/ioncb-hassio-addons/app-retro-web/pull/20))
-- ⬆️ Update alpine_3_24/libssl3 to v3.5.10-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#21](https://github.com/ioncb-hassio-addons/app-retro-web/pull/21))
-- ⬆️ Update alpine_3_24/openssl to v3.5.10-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#22](https://github.com/ioncb-hassio-addons/app-retro-web/pull/22))
-- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#23](https://github.com/ioncb-hassio-addons/app-retro-web/pull/23))
+- ⬆️ Update alpine_3_24/nodejs to v24.24.0-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#27](https://github.com/ioncb-hassio-addons/app-retro-web/pull/27))
+- ⬆️ Update helmet to v8.3.1 @[renovate[bot]](https://github.com/apps/renovate) ([#24](https://github.com/ioncb-hassio-addons/app-retro-web/pull/24))
+- ⬆️ Update helmet to v9 @[renovate[bot]](https://github.com/apps/renovate) ([#25](https://github.com/ioncb-hassio-addons/app-retro-web/pull/25))
+- ⬆️ Update express-rate-limit to v8.7.6 @[renovate[bot]](https://github.com/apps/renovate) ([#26](https://github.com/ioncb-hassio-addons/app-retro-web/pull/26))
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 @[renovate[bot]](https://github.com/apps/renovate) ([#28](https://github.com/ioncb-hassio-addons/app-retro-web/pull/28))
